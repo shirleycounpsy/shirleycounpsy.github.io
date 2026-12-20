@@ -48,6 +48,49 @@
         "jobTitle": "香港心理學會註冊輔導心理學家",
         "url": "https://shirleycounpsy.com/",
         "sameAs": ["https://www.instagram.com/shirley.counsellingpsy"]
+      },
+      {
+        "@type": "Book",
+        "name": "低谷自救心理學",
+        "author": "香港心理學會‧輔導心理學部",
+        "contributor": { "@id": "https://shirleycounpsy.com/#person" },
+        "publisher": { "@type": "Organization", "name": "萬里機構" },
+        "datePublished": "2026-06-30",
+        "isbn": "9789621476807",
+        "inLanguage": "zh-HK",
+        "url": "https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621476807",
+        "image": "https://shirleycounpsy.com/images/book4.jpg",
+        "description": "十五個歷經失敗的真實故事，從心理學角度解讀，在低谷中尋回復原的力量。"
+      },
+      {
+        "@type": "Book",
+        "name": "一念間",
+        "author": { "@id": "https://shirleycounpsy.com/#person" },
+        "publisher": { "@type": "Organization", "name": "萬里機構" },
+        "datePublished": "2025",
+        "inLanguage": "zh-HK",
+        "url": "https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621476296",
+        "image": "https://shirleycounpsy.com/images/book1.jpg"
+      },
+      {
+        "@type": "Book",
+        "name": "與孩同行",
+        "author": { "@id": "https://shirleycounpsy.com/#person" },
+        "publisher": { "@type": "Organization", "name": "新雅" },
+        "datePublished": "2023",
+        "inLanguage": "zh-HK",
+        "url": "https://www.sunya.com.hk/tc/book_details.php?refid=2720&category_id=5",
+        "image": "https://shirleycounpsy.com/images/book2.jpg"
+      },
+      {
+        "@type": "Book",
+        "name": "心理學家的工具箱",
+        "author": { "@id": "https://shirleycounpsy.com/#person" },
+        "publisher": { "@type": "Organization", "name": "萬里機構" },
+        "datePublished": "2021",
+        "inLanguage": "zh-HK",
+        "url": "https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621475718",
+        "image": "https://shirleycounpsy.com/images/book3.jpg"
       }
     ]
   }
@@ -719,11 +762,13 @@
     .books-section .section-label::before { background: var(--muted); }
 
     .books-grid {
-      display: flex;
-      gap: 3.5rem;
-      justify-content: center;
-      margin-top: 2rem;
-      flex-wrap: wrap;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 2.4rem 1.6rem;
+      justify-items: center;
+      align-items: start;
+      margin: 2rem auto 0;
+      max-width: 980px;
     }
 
     .book-item {
@@ -731,6 +776,8 @@
       display: flex;
       flex-direction: column;
       align-items: center;
+      width: 100%;
+      max-width: 190px;
     }
 
     .book-item picture { display: contents; }
@@ -759,6 +806,7 @@
       line-height: 1.6;
       transition: color 0.2s;
       letter-spacing: 0.03em;
+      max-width: 11.5em;
     }
 
     .book-title:hover { color: var(--pink); }
@@ -817,6 +865,15 @@
     }
 
     /* ============ RESPONSIVE ============ */
+    @media (max-width: 980px) {
+      .books-section { padding-left: 2.5rem; padding-right: 2.5rem; }
+      .books-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2.2rem 1.4rem;
+        max-width: 460px;
+      }
+    }
+
     @media (max-width: 900px) {
       .nav { padding: 0.9rem 2rem; }
       .hero-text { padding: 3rem 2.5rem; }
@@ -845,10 +902,18 @@
       .articles-grid { grid-template-columns: 1fr; }
 
       .books-section { padding: 2.5rem 1.8rem; }
-      .books-grid { gap: 2rem; }
+      .books-grid { gap: 2rem 1.2rem; }
 
       .footer { grid-template-columns: 1fr; gap: 1.4rem; padding: 2rem 1.8rem; }
       .footer-right { align-items: flex-start; }
+    }
+
+    @media (max-width: 420px) {
+      .books-grid { max-width: 340px; }
+      .book-cover {
+        width: 138px;
+        height: 201px;
+      }
     }
   </style>
 </head>
@@ -925,33 +990,43 @@
     <h2 class="section-title heading">我的著作</h2>
     <div class="books-grid">
       <div class="book-item">
-        <a href="https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621476296" target="_blank">
+        <a href="https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621476807" target="_blank" rel="noopener noreferrer">
+          <picture>
+            <source srcset="images/book4.webp" type="image/webp" />
+            <img class="book-cover" src="images/book4.jpg" alt="《低谷自救心理學》書籍封面" width="486" height="700" loading="lazy" decoding="async" />
+          </picture>
+        </a>
+        <a href="https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621476807" target="_blank" rel="noopener noreferrer" class="book-title">《低谷自救心理學》</a>
+        <p class="book-meta">2026 &nbsp;·&nbsp; 萬里機構 &nbsp;·&nbsp; 合著</p>
+      </div>
+      <div class="book-item">
+        <a href="https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621476296" target="_blank" rel="noopener noreferrer">
           <picture>
             <source srcset="images/book1.webp" type="image/webp" />
             <img class="book-cover" src="images/book1.jpg" alt="《一念間》書籍封面" width="486" height="700" loading="lazy" decoding="async" />
           </picture>
         </a>
-        <a href="https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621476296" target="_blank" class="book-title">《一念間》</a>
+        <a href="https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621476296" target="_blank" rel="noopener noreferrer" class="book-title">《一念間》</a>
         <p class="book-meta">2025 &nbsp;·&nbsp; 萬里機構</p>
       </div>
       <div class="book-item">
-        <a href="https://www.sunya.com.hk/tc/book_details.php?refid=2720&category_id=5" target="_blank">
+        <a href="https://www.sunya.com.hk/tc/book_details.php?refid=2720&category_id=5" target="_blank" rel="noopener noreferrer">
           <picture>
             <source srcset="images/book2.webp" type="image/webp" />
             <img class="book-cover" src="images/book2.jpg" alt="《與孩同行》書籍封面" width="491" height="700" loading="lazy" decoding="async" />
           </picture>
         </a>
-        <a href="https://www.sunya.com.hk/tc/book_details.php?refid=2720&category_id=5" target="_blank" class="book-title">《與孩同行》</a>
+        <a href="https://www.sunya.com.hk/tc/book_details.php?refid=2720&category_id=5" target="_blank" rel="noopener noreferrer" class="book-title">《與孩同行》</a>
         <p class="book-meta">2023 &nbsp;·&nbsp; 新雅</p>
       </div>
       <div class="book-item">
-        <a href="https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621475718" target="_blank">
+        <a href="https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621475718" target="_blank" rel="noopener noreferrer">
           <picture>
             <source srcset="images/book3.webp" type="image/webp" />
             <img class="book-cover" src="images/book3.jpg" alt="《心理學家的工具箱》書籍封面" width="483" height="700" loading="lazy" decoding="async" />
           </picture>
         </a>
-        <a href="https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621475718" target="_blank" class="book-title">《心理學家的工具箱》</a>
+        <a href="https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621475718" target="_blank" rel="noopener noreferrer" class="book-title">《心理學家的工具箱》</a>
         <p class="book-meta">2021 &nbsp;·&nbsp; 萬里機構</p>
       </div>
     </div>
