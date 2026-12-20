@@ -1,19 +1,64 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-HK">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>明心櫞 — 輔導心理 by Shirley</title>
   <meta name="description" content="黃家盈 Shirley，香港心理學會註冊輔導心理學家。在這裡，我分享輔導知識與人生洞見，陪伴你認識自己。" />
+  <link rel="canonical" href="https://shirleycounpsy.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="明心櫞 · 輔導心理 by Shirley" />
+  <meta property="og:title" content="明心櫞 — 輔導心理 by Shirley" />
+  <meta property="og:description" content="黃家盈 Shirley，香港心理學會註冊輔導心理學家。在這裡，我分享輔導知識與人生洞見，陪伴你認識自己。" />
+  <meta property="og:url" content="https://shirleycounpsy.com/" />
+  <meta property="og:image" content="https://shirleycounpsy.com/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="zh_HK" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="明心櫞 — 輔導心理 by Shirley" />
+  <meta name="twitter:description" content="黃家盈 Shirley，香港心理學會註冊輔導心理學家。在這裡，我分享輔導知識與人生洞見，陪伴你認識自己。" />
+  <meta name="twitter:image" content="https://shirleycounpsy.com/images/og-image.jpg" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Kaisei+Decol:wght@400;700&family=Klee+One:wght@400;600&family=Noto+Serif+TC:wght@300&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://shirleycounpsy.com/#website",
+        "name": "明心櫞",
+        "alternateName": "明心櫞 · 輔導心理 by Shirley",
+        "url": "https://shirleycounpsy.com/",
+        "inLanguage": "zh-HK",
+        "description": "黃家盈 Shirley，香港心理學會註冊輔導心理學家。在這裡，我分享輔導知識與人生洞見，陪伴你認識自己。",
+        "publisher": { "@id": "https://shirleycounpsy.com/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://shirleycounpsy.com/#person",
+        "name": "黃家盈",
+        "alternateName": ["Shirley Wong", "Shirley"],
+        "jobTitle": "香港心理學會註冊輔導心理學家",
+        "url": "https://shirleycounpsy.com/",
+        "sameAs": ["https://www.instagram.com/shirley.counsellingpsy"]
+      }
+    ]
+  }
+  </script>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --pink:        #C49898;
+      --pink:        #8A5A5A;
+      --pink-hover:  #734C4C;
       --pink-light:  #fce1de;
       --pink-mid:    #F2E5E0;
       --sage:        #CEC0B8;
@@ -21,7 +66,7 @@
       --cream:       #FDFAF8;
       --dark:        #2D2220;
       --mid:         #7A6858;
-      --muted:       #9A8A78;
+      --muted:       #6F5F50;
       --border:      #E4D4C8;
       --shadow-warm: 0 4px 28px rgba(45, 34, 32, 0.08);
       --shadow-hover: 0 10px 40px rgba(45, 34, 32, 0.13);
@@ -163,7 +208,7 @@
       gap: 0.75rem;
       font-size: 0.78rem;
       letter-spacing: 0.2em;
-      color: #9A8A78;
+      color: var(--muted);
       text-transform: uppercase;
       margin-bottom: 1.4rem;
     }
@@ -173,7 +218,7 @@
       display: block;
       width: 2rem;
       height: 1px;
-      background: #9A8A78;
+      background: var(--muted);
       opacity: 0.6;
       flex-shrink: 0;
     }
@@ -210,7 +255,7 @@
     }
 
     .hero-cta:hover {
-      background: #B48888;
+      background: var(--pink-hover);
       transform: translateY(-2px);
       box-shadow: 0 8px 24px rgba(196, 152, 152, 0.4);
     }
@@ -242,11 +287,15 @@
       z-index: 1;
     }
 
+    .hero-image picture,
     .hero-image img {
       position: absolute;
       inset: 0;
       width: 100%;
       height: 100%;
+    }
+
+    .hero-image img {
       object-fit: cover;
       object-position: 35% center;
     }
@@ -290,7 +339,7 @@
     .band-label {
       font-size: 0.78rem;
       letter-spacing: 0.24em;
-      color: #B8A898;
+      color: var(--muted);
       text-transform: uppercase;
       margin-bottom: 2rem;
       position: relative;
@@ -342,7 +391,7 @@
 
     .band-attr {
       font-size: 0.83rem;
-      color: #B09090;
+      color: var(--pink);
       margin-top: 2rem;
       letter-spacing: 0.1em;
       position: relative;
@@ -361,7 +410,7 @@
     .sage-label {
       font-size: 0.78rem;
       letter-spacing: 0.22em;
-      color: #8A7A68;
+      color: #5A4A3C;
       text-transform: uppercase;
       margin-bottom: 0.8rem;
       display: flex;
@@ -374,7 +423,7 @@
       display: block;
       width: 1.5rem;
       height: 1px;
-      background: #8A7A68;
+      background: #5A4A3C;
       opacity: 0.6;
       flex-shrink: 0;
     }
@@ -388,7 +437,7 @@
 
     .sage-body {
       font-size: 0.98rem;
-      color: #6B5848;
+      color: #4F4034;
       line-height: 2;
     }
 
@@ -474,7 +523,7 @@
     .section-label {
       font-size: 0.78rem;
       letter-spacing: 0.22em;
-      color: #9A8A78;
+      color: var(--muted);
       text-transform: uppercase;
       margin-bottom: 0.6rem;
       display: flex;
@@ -487,7 +536,7 @@
       display: block;
       width: 1.5rem;
       height: 1px;
-      background: #9A8A78;
+      background: var(--muted);
       opacity: 0.6;
       flex-shrink: 0;
     }
@@ -584,8 +633,8 @@
       flex-shrink: 0;
     }
 
-    .card-tag-pink { color: #C49898; }
-    .card-tag-green { color: #8A7A68; }
+    .card-tag-pink { color: var(--pink); }
+    .card-tag-green { color: var(--muted); }
 
     .card-title {
       font-size: 1.05rem;
@@ -595,10 +644,31 @@
       margin-bottom: 0.7rem;
     }
 
+    .card-excerpt {
+      font-size: 0.86rem;
+      color: var(--mid);
+      line-height: 1.75;
+      margin-bottom: 0.7rem;
+    }
+
     .card-meta {
       font-size: 0.8rem;
       color: var(--muted);
       letter-spacing: 0.04em;
+    }
+
+    .articles-fallback,
+    .articles-loading {
+      text-align: center;
+      padding: 3rem;
+      color: var(--muted);
+      grid-column: 1 / -1;
+    }
+
+    .articles-fallback a {
+      color: var(--pink);
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
     }
 
     .article-card-sm {
@@ -645,8 +715,8 @@
       overflow: hidden;
     }
 
-    .books-section .section-label { color: #B8A898; }
-    .books-section .section-label::before { background: #B8A898; }
+    .books-section .section-label { color: var(--muted); }
+    .books-section .section-label::before { background: var(--muted); }
 
     .books-grid {
       display: flex;
@@ -662,6 +732,8 @@
       flex-direction: column;
       align-items: center;
     }
+
+    .book-item picture { display: contents; }
 
     .book-cover {
       width: 170px;
@@ -740,7 +812,7 @@
 
     .footer-copy {
       font-size: 0.7rem;
-      color: #C0A8A4;
+      color: var(--muted);
       letter-spacing: 0.06em;
     }
 
@@ -789,7 +861,7 @@
       <small>輔導心理 by Shirley</small>
     </a>
     <div class="nav-links">
-      <a href="#">首頁</a>
+      <a href="/">首頁</a>
       <a href="about.html">關於我</a>
       <a href="/notes/文章/">文章</a>
     </div>
@@ -809,7 +881,10 @@
       </div>
     </div>
     <div class="hero-image">
-      <img src="images/hero.jpg" alt="黃家盈 Shirley — 香港心理學會註冊輔導心理學家">
+      <picture>
+        <source srcset="images/hero.webp" type="image/webp" />
+        <img src="images/hero.jpg" alt="輔導室一角，粉色座椅旁放著小盆栽與木碗" width="1400" height="1367" fetchpriority="high" decoding="async" />
+      </picture>
     </div>
   </section>
 
@@ -834,9 +909,10 @@
     <p class="section-label">近期分享</p>
     <h2 class="section-title heading">最新文章</h2>
     <div class="articles-grid" id="articles-grid">
-      <div style="text-align: center; padding: 3rem; color: #9A8A78;">
-        加載中...
-      </div>
+      <div class="articles-loading">正在載入文章…</div>
+      <noscript>
+        <p class="articles-fallback">請<a href="/notes/文章/">瀏覽所有文章</a>。</p>
+      </noscript>
     </div>
     <a class="view-all" href="/notes/文章/">瀏覽所有文章 →</a>
   </section>
@@ -850,21 +926,30 @@
     <div class="books-grid">
       <div class="book-item">
         <a href="https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621476296" target="_blank">
-          <img class="book-cover" src="images/book1.jpg" alt="一念間">
+          <picture>
+            <source srcset="images/book1.webp" type="image/webp" />
+            <img class="book-cover" src="images/book1.jpg" alt="《一念間》書籍封面" width="486" height="700" loading="lazy" decoding="async" />
+          </picture>
         </a>
         <a href="https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621476296" target="_blank" class="book-title">《一念間》</a>
         <p class="book-meta">2025 &nbsp;·&nbsp; 萬里機構</p>
       </div>
       <div class="book-item">
         <a href="https://www.sunya.com.hk/tc/book_details.php?refid=2720&category_id=5" target="_blank">
-          <img class="book-cover" src="images/book2.jpg" alt="與孩同行">
+          <picture>
+            <source srcset="images/book2.webp" type="image/webp" />
+            <img class="book-cover" src="images/book2.jpg" alt="《與孩同行》書籍封面" width="491" height="700" loading="lazy" decoding="async" />
+          </picture>
         </a>
         <a href="https://www.sunya.com.hk/tc/book_details.php?refid=2720&category_id=5" target="_blank" class="book-title">《與孩同行》</a>
         <p class="book-meta">2023 &nbsp;·&nbsp; 新雅</p>
       </div>
       <div class="book-item">
         <a href="https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621475718" target="_blank">
-          <img class="book-cover" src="images/book3.jpg" alt="心理學家的工具箱">
+          <picture>
+            <source srcset="images/book3.webp" type="image/webp" />
+            <img class="book-cover" src="images/book3.jpg" alt="《心理學家的工具箱》書籍封面" width="483" height="700" loading="lazy" decoding="async" />
+          </picture>
         </a>
         <a href="https://www.wanlibk.com/cgi-bin/isbn_pages.asp?txtIsbn=9789621475718" target="_blank" class="book-title">《心理學家的工具箱》</a>
         <p class="book-meta">2021 &nbsp;·&nbsp; 萬里機構</p>
@@ -887,19 +972,175 @@
   </footer>
 
   <script>
-    function loadLatestArticles() {
-      const articles = [
-        { title: '曾經，你也是那個不說的孩子', url: '/notes/文章/曾經，你也是那個不說的孩子', tag: '親子相處', tagColor: 'card-tag-pink' },
-        { title: '感同身受的距離', url: '/notes/文章/感同身受的距離', tag: '自我成長', tagColor: 'card-tag-green' }
-      ];
+    const ARTICLES_FALLBACK_HTML = '<p class="articles-fallback">暫時未能載入最新文章。<a href="/notes/文章/">前往文章庫</a></p>';
+    const LATEST_COUNT = 2;
 
-      let html = '';
-      articles.forEach((article, index) => {
-        const isMainCard = index === 0;
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
 
-        if (isMainCard) {
-          html += `
-            <a href="${article.url}" style="text-decoration: none; color: inherit;">
+    function isArticleSlug(slug) {
+      if (!slug || slug === 'index' || slug === '文章' || slug === '文章/') return false;
+      if (!slug.startsWith('文章/')) return false;
+      const rest = slug.slice('文章/'.length);
+      return Boolean(rest) && rest !== 'index' && !rest.endsWith('/index');
+    }
+
+    function articleUrl(slug) {
+      return '/notes/' + String(slug).split('/').map(encodeURIComponent).join('/');
+    }
+
+    function notesPathFromLink(link) {
+      try {
+        const url = new URL(link, 'https://shirleycounpsy.com');
+        const path = decodeURIComponent(url.pathname);
+        const marker = '/notes/';
+        const index = path.indexOf(marker);
+        if (index >= 0) return path.slice(index + marker.length).replace(/\/$/, '');
+        return path.replace(/^\//, '').replace(/\/$/, '');
+      } catch (error) {
+        return '';
+      }
+    }
+
+    function makeExcerpt(content, title) {
+      let text = String(content || '').replace(/\s+/g, ' ').trim();
+      if (title && text.startsWith(title)) {
+        text = text.slice(title.length).trim();
+      }
+      if (text.length > 68) {
+        text = text.slice(0, 68).replace(/[，。、；：\s]+$/g, '') + '……';
+      }
+      return text;
+    }
+
+    function formatDate(value) {
+      if (!value) return '';
+      const date = new Date(value);
+      if (Number.isNaN(date.getTime())) return '';
+      return date.getUTCFullYear() + '年' + (date.getUTCMonth() + 1) + '月' + date.getUTCDate() + '日';
+    }
+
+    function tagMeta(tags) {
+      const list = Array.isArray(tags) ? tags.filter(Boolean) : [];
+      const tag = list[0] || '文章';
+      const tagColor = list.includes('親子相處') ? 'card-tag-pink' : 'card-tag-green';
+      return { tag, tagColor };
+    }
+
+    function parseRssItems(xmlText) {
+      const doc = new DOMParser().parseFromString(xmlText, 'text/xml');
+      if (doc.querySelector('parsererror')) {
+        throw new Error('RSS parse error');
+      }
+      return Array.from(doc.querySelectorAll('item')).map((item) => {
+        const title = item.querySelector('title')?.textContent?.trim() || '';
+        const link = item.querySelector('link')?.textContent?.trim() || '';
+        const pubDate = item.querySelector('pubDate')?.textContent?.trim() || '';
+        const description = item.querySelector('description')?.textContent || '';
+        const slug = notesPathFromLink(link);
+        return { title, link, pubDate, description, slug };
+      });
+    }
+
+    function rssDateMap(items) {
+      const map = new Map();
+      items.forEach((item) => {
+        if (item.slug) map.set(item.slug, item.pubDate);
+        if (item.title) map.set('title:' + item.title, item.pubDate);
+      });
+      return map;
+    }
+
+    async function fetchArticleDate(slug) {
+      const response = await fetch(articleUrl(slug));
+      if (!response.ok) return '';
+      const html = await response.text();
+      const match = html.match(/<time[^>]*datetime="([^"]+)"/i);
+      return match ? match[1] : '';
+    }
+
+    async function loadFromContentIndex() {
+      const response = await fetch('/notes/static/contentIndex.json');
+      if (!response.ok) throw new Error('contentIndex unavailable');
+      const data = await response.json();
+      const entries = Object.entries(data).filter(([slug]) => isArticleSlug(slug));
+      if (!entries.length) throw new Error('no articles in contentIndex');
+
+      let dates = new Map();
+      try {
+        const rssResponse = await fetch('/notes/index.xml');
+        if (rssResponse.ok) {
+          dates = rssDateMap(parseRssItems(await rssResponse.text()));
+        }
+      } catch (error) {
+        dates = new Map();
+      }
+
+      const articles = await Promise.all(entries.map(async ([slug, entry]) => {
+        const title = entry.title || slug.replace(/^文章\//, '');
+        let rawDate = dates.get(slug) || dates.get('title:' + title) || '';
+        if (!rawDate) {
+          try {
+            rawDate = await fetchArticleDate(slug);
+          } catch (error) {
+            rawDate = '';
+          }
+        }
+        const { tag, tagColor } = tagMeta(entry.tags);
+        return {
+          title,
+          url: articleUrl(entry.slug || slug),
+          excerpt: makeExcerpt(entry.content, title),
+          dateLabel: formatDate(rawDate),
+          sortTime: rawDate ? new Date(rawDate).getTime() : 0,
+          tag,
+          tagColor
+        };
+      }));
+
+      articles.sort((a, b) => b.sortTime - a.sortTime);
+      return articles.slice(0, LATEST_COUNT);
+    }
+
+    async function loadFromRss() {
+      const response = await fetch('/notes/index.xml');
+      if (!response.ok) throw new Error('RSS unavailable');
+      const items = parseRssItems(await response.text())
+        .filter((item) => isArticleSlug(item.slug))
+        .sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate))
+        .slice(0, LATEST_COUNT);
+
+      if (!items.length) throw new Error('no RSS articles');
+
+      return items.map((item) => ({
+        title: item.title,
+        url: articleUrl(item.slug),
+        excerpt: makeExcerpt(item.description, item.title),
+        dateLabel: formatDate(item.pubDate),
+        tag: '文章',
+        tagColor: 'card-tag-green'
+      }));
+    }
+
+    function renderArticles(articles) {
+      const html = articles.map((article, index) => {
+        const title = escapeHtml(article.title);
+        const excerpt = escapeHtml(article.excerpt);
+        const dateLabel = escapeHtml(article.dateLabel);
+        const tag = escapeHtml(article.tag);
+        const url = escapeHtml(article.url);
+        const excerptHtml = excerpt ? `<p class="card-excerpt">${excerpt}</p>` : '';
+        const metaHtml = dateLabel ? `<p class="card-meta">${dateLabel}</p>` : '';
+
+        if (index === 0) {
+          return `
+            <a href="${url}">
               <div class="article-card-main">
                 <div class="article-card-image">
                   <div class="card-blob"></div>
@@ -907,27 +1148,42 @@
                   <div class="card-leaf-2"></div>
                 </div>
                 <div class="article-card-body">
-                  <p class="card-tag ${article.tagColor}">${article.tag}</p>
-                  <h3 class="card-title">${article.title}</h3>
-                  <p class="card-meta">4 分鐘閱讀</p>
+                  <p class="card-tag ${article.tagColor}">${tag}</p>
+                  <h3 class="card-title">${title}</h3>
+                  ${excerptHtml}
+                  ${metaHtml}
                 </div>
               </div>
             </a>
           `;
-        } else {
-          html += `
-            <a href="${article.url}" style="text-decoration: none; color: inherit;">
-              <div class="article-card-sm">
-                <p class="card-tag ${article.tagColor}">${article.tag}</p>
-                <h3 class="card-title">${article.title}</h3>
-                <p class="card-meta">3 分鐘閱讀</p>
-              </div>
-            </a>
-          `;
         }
-      });
+
+        return `
+          <a href="${url}">
+            <div class="article-card-sm">
+              <p class="card-tag ${article.tagColor}">${tag}</p>
+              <h3 class="card-title">${title}</h3>
+              ${excerptHtml}
+              ${metaHtml}
+            </div>
+          </a>
+        `;
+      }).join('');
 
       document.getElementById('articles-grid').innerHTML = html;
+    }
+
+    async function loadLatestArticles() {
+      const grid = document.getElementById('articles-grid');
+      try {
+        renderArticles(await loadFromContentIndex());
+      } catch (indexError) {
+        try {
+          renderArticles(await loadFromRss());
+        } catch (rssError) {
+          grid.innerHTML = ARTICLES_FALLBACK_HTML;
+        }
+      }
     }
 
     document.addEventListener('DOMContentLoaded', loadLatestArticles);
